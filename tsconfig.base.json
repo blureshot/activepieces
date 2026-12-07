@@ -223,6 +223,9 @@
       "@activepieces/piece-buffer": [
         "packages/pieces/community/buffer/src/index.ts"
       ],
+      "@activepieces/piece-bulko": [
+        "packages/pieces/community/bulko/src/index.ts"
+      ],
       "@activepieces/piece-bumpups": [
         "packages/pieces/community/bumpups/src/index.ts"
       ],

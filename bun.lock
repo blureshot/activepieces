@@ -1502,6 +1502,19 @@
         "vitest": "5.0.5",
       },
     },
+    "packages/pieces/community/bulko": {
+      "name": "@activepieces/piece-bulko",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+      },
+    },
     "packages/pieces/community/bumpups": {
       "name": "@activepieces/piece-bumpups",
       "version": "0.2.2",
@@ -11820,6 +11833,8 @@
     "@activepieces/piece-bubble": ["@activepieces/piece-bubble@workspace:packages/pieces/community/bubble"],
 
     "@activepieces/piece-buffer": ["@activepieces/piece-buffer@workspace:packages/pieces/community/buffer"],
+
+    "@activepieces/piece-bulko": ["@activepieces/piece-bulko@workspace:packages/pieces/community/bulko"],
 
     "@activepieces/piece-bumpups": ["@activepieces/piece-bumpups@workspace:packages/pieces/community/bumpups"],
 
